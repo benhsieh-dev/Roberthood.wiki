@@ -4,5 +4,5 @@ Welcome to the Robinhood wiki!
 
 Robinhood Live
 
-* MVP list
+* [MVP list](https://github.com/bqh5026/Robinhood/wiki/mvp-list)
 * Schema
