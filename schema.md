@@ -12,6 +12,10 @@ users
 | created_at	  | datetime  | not null |
 | updated_at	  | datetime  | not null | 
 
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
+
 ## stocks
 
 | column name	| data type | details  |
@@ -23,9 +27,14 @@ users
 | stock_price	| decimal   |          | 
 | watchlist_id	| integer   | indexed  |
 | portfolio_id	| integer   | indexed, unique | 
+| company_info  | text      | not null |
 | created_at	| datetime  | not null | 
 | updated_at	| datetime  | not null |
 
+* index on investor_id, unique: true
+* index on ticker, unique: true
+* index on company_name, unique: true
+* index portfolio_id, unique: true
 
 ## watchlists 
 
@@ -36,4 +45,8 @@ users
 | user_id	| integer	| not null, indexed, unique | 
 | created_at	| datetime	| not null | 
 | updated_at	| datetime	| not null | 
+
+* index on user_id, unique: true
+
+
 
