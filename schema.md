@@ -25,7 +25,7 @@ users
 | ticker	| string    | not null, indexed, unique |
 | company_name	| string    | not null, indexed, unique | 
 | stock_price	| decimal   |          | 
-| watchlist_id	| integer   | indexed  |
+| watchlist_id	| integer   | indexed, unique  |
 | portfolio_id	| integer   | indexed, unique | 
 | company_info  | text      | not null |
 | created_at	| datetime  | not null | 
@@ -34,6 +34,7 @@ users
 * index on investor_id, unique: true
 * index on ticker, unique: true
 * index on company_name, unique: true
+* index watchlist_id, unique: true
 * index portfolio_id, unique: true
 
 ## watchlists 
