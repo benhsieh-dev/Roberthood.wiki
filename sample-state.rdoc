@@ -1,0 +1,49 @@
+{
+  entities: {
+      users: {
+      11:   {
+       id: 11,
+       username: "warren_buffet"
+       }
+     },
+    stocks: {
+       ticker "zm": {
+       company_name: "Zoom Video Communication, Inc.",
+       company_info: "Zoom Video Communications, Inc. provides a video-first communications platform that delivers 
+       changes how people interact. It connects people through frictionless video, voice, chat, and content 
+       sharing. The company's cloud-native platform enables face-to-face video experiences and connects users 
+       across various devices and locations in a single meeting."},
+       portfolio_id: 11,
+       watchlist_id: n/a,
+       stock_price: $135.25,
+       updated_at: 03/15/2020 3:59pm
+     },
+       ticker "nvda": {
+       company_name: "NVIDIA Corporation",
+       company_info: "NVIDIA Corporation operates as a visual computing company worldwide. It operates in two 
+       segments, GPU and Tegra Processor."},
+       portfolio_id: 11,
+       watchlist_id: n/a,
+       stock_price: $255.18,
+       updated_at: 03/15/2020 3:59pm
+     },
+       ticker "aapl": {
+       company_name: "Apple Inc.",
+       company_info: "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, 
+       wearables, and accessories worldwide. It also sells various related services."},
+       portfolio_id: n/a,
+       watchlist_id: 11,
+       stock_price: $256.81,
+       updated_at: 03/15/2020 3:59pm
+     },
+
+   },
+   ui: {
+    loading: true/false
+  }, 
+   errors: {
+    login: ["Incorrect username/password combination"],
+    search: ["Ticker not found"]
+  },
+   session: { currentUserId: 11 }
+}
