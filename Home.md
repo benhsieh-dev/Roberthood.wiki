@@ -1,8 +1,8 @@
-Welcome to the Robinhood wiki!
+Welcome to the Roberthood wiki!
 
 # **Robinhood Design Documents**
 
-Robinhood Live
+Roberthood Live
 
-* [MVP list](https://github.com/bqh5026/Robinhood/wiki/mvp-list)
-* [Schema](https://github.com/bqh5026/Robinhood/wiki/schema)
+* [MVP list](https://github.com/bqh5026/Roberthood/wiki/mvp-list)
+* [Schema](https://github.com/bqh5026/Roberthood/wiki/schema)
