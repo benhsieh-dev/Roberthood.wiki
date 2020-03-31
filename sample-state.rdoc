@@ -46,7 +46,7 @@
        watchlist_id: 11,
        stock_price: $28.21,
        updated_at: 03/15/2020 3:59pm
-     },
+     }
    },
    ui: {
     loading: true/false
