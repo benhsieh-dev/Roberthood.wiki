@@ -31,12 +31,22 @@
        company_name: "Apple Inc.",
        company_info: "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, 
        wearables, and accessories worldwide. It also sells various related services."},
-       portfolio_id: n/a,
+       portfolio_id: 11,
        watchlist_id: 11,
        stock_price: $256.81,
        updated_at: 03/15/2020 3:59pm
      },
 
+       ticker "work": {
+       company_name: "Slack Technologies, Inc.",
+       company_info: "Slack Technologies, Inc. operates Slack, a business technology software platform in the 
+       United States and internationally. Its platform brings together people, applications, and data, as well as 
+       sells its offering under a software-as-a-service model."},
+       portfolio_id: n/a,
+       watchlist_id: 11,
+       stock_price: $28.21,
+       updated_at: 03/15/2020 3:59pm
+     },
    },
    ui: {
     loading: true/false
