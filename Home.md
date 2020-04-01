@@ -7,3 +7,4 @@ Roberthood Live
 * [MVP list](https://github.com/bqh5026/Roberthood/wiki/mvp-list)
 * [Schema](https://github.com/bqh5026/Roberthood/wiki/schema)
 * [Sample State](https://github.com/bqh5026/Roberthood/wiki/sample-state)
+* [Front end routes and components](https://github.com/bqh5026/Roberthood/wiki/frontend-routes)
