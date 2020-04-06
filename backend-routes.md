@@ -4,7 +4,7 @@
 * GET / StaticPagesController#root
 
 ## API Endpoints
-### users
+### user
 * GET /api/user - returns a user information of displayed stocks 
 * POST /api/user - sign up
 
@@ -22,7 +22,7 @@
 * POST /api/watchlists/:watchlist_id - add a stock to watchlist
 * DELETE /api/watchlists/:watchlist_id - remove a stock from watchlist
 
-###transactions
+### transactions
 * GET /api/transactions -return relevant transactions (filtered by data/params)
 * GET /api/transactions/:id - returns transaction
 * PATCH /api/transactions/:id - edit a stock transaction information
