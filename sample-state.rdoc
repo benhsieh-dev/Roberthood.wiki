@@ -1,13 +1,14 @@
+```
 {
-  entities: {
+  entities  {
       users: {
       11:   {
        id: 11,
        username: "warren_buffet"
        }
      },
-    stocks: {
-       ticker "zm": {
+    stocks: [ id: 1 {
+       ticker: "zm", 
        company_name: "Zoom Video Communication, Inc.",
        company_info: "Zoom Video Communications, Inc. provides a video-first communications platform that delivers 
        changes how people interact. It connects people through frictionless video, voice, chat, and content 
@@ -17,9 +18,10 @@
        watchlist_id: n/a,
        stock_price: $135.25,
        updated_at: 03/15/2020 3:59pm
-     },
-       ticker "nvda": {
-       company_name: "NVIDIA Corporation",
+     }, 
+       id: 2 {
+       ticker: "nvda", 
+       company_name: "NVIDIA Corporporation",
        company_info: "NVIDIA Corporation operates as a visual computing company worldwide. It operates in two 
        segments, GPU and Tegra Processor."},
        portfolio_id: 11,
@@ -27,7 +29,8 @@
        stock_price: $255.18,
        updated_at: 03/15/2020 3:59pm
      },
-       ticker "aapl": {
+       id: 3 {
+       ticker: "aapl", 
        company_name: "Apple Inc.",
        company_info: "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, 
        wearables, and accessories worldwide. It also sells various related services."},
@@ -36,8 +39,17 @@
        stock_price: $256.81,
        updated_at: 03/15/2020 3:59pm
      },
-
-       ticker "work": {
+       id: 4 {
+       ticker: "sbux"
+       company_name: "Starbucks Corporation",
+       company_info: "Starbucks Corporation, together with its subsidiaries, operates as a roaster, marketer, and retailer of specialty coffee worldwide."},
+       portfolio_id: 11,
+       watchlist_id: n/a,
+       stock_price: $66.25,
+       updated_at: 03/15/2020 3:59pm
+     },
+       id: 5 {
+       ticker: "work"
        company_name: "Slack Technologies, Inc.",
        company_info: "Slack Technologies, Inc. operates Slack, a business technology software platform in the 
        United States and internationally. Its platform brings together people, applications, and data, as well as 
@@ -47,7 +59,7 @@
        stock_price: $28.21,
        updated_at: 03/15/2020 3:59pm
      }
-   },
+   }],
    ui: {
     loading: true/false
   }, 
@@ -57,3 +69,4 @@
   },
    session: { currentUserId: 11 }
 }
+```
