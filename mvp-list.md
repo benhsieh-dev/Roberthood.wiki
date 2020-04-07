@@ -4,7 +4,7 @@ mvp list
 
 Robinhood is a platform that enables stock, ETF, and cryptocurrency tradings. In addition, Robinhood also provides banking. 
 
-1. Hosting on Heroku
+1. Hosting on Heroku (4/6/2020)
 
 2. New account creation, login, and guest/demo login
 
