@@ -11,14 +11,16 @@ Robinhood is a platform that enables stock, ETF, and cryptocurrency tradings. In
 * Users can use a demo login to try the site
 
 ### 3. Dashboard and Portfolio
-* News generator
+* News generator API
 
 ### 4. Asset / Stock Detail
+* Stock price search API
+* Graph API 
 
 ### 5. Watchlist
 
 ### 6. Asset / Stock Search
-* Stock price search
+
 
 ### 7. Production README
 
